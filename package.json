@@ -1,0 +1,12 @@
+{
+  "name": "native-desktop-qa-recorder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reusable native macOS desktop QA recorder with screen, system audio, voice-processed mic audio, screenshots, and review artifacts.",
+  "license": "MIT",
+  "scripts": {
+    "start": "PYTHONPATH=packages python3 packages/native_desktop_qa/server.py",
+    "qa-recorder": "PYTHONPATH=packages python3 packages/native_desktop_qa/server.py",
+    "qa-review": "PYTHONPATH=packages python3 packages/native_desktop_qa/review.py"
+  }
+}
